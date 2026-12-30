@@ -1,4 +1,5 @@
 #include <eosio/action.hpp>
+#include <eosio/asset.hpp>
 #include <eosio/eosio.hpp>
 #include <algorithm>
 #include <map>
